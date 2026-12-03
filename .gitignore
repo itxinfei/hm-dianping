@@ -31,3 +31,6 @@ build/
 
 ### VS Code ###
 .vscode/
+
+# 大文件仅保留本地
+/nginx-1.18.0.zip
